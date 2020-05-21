@@ -21,3 +21,18 @@ Then its time to actually build the ardupilot software as a SITL package
 ./waf configure --board sitl
 ./waf sub
 ```
+now we have to configure gazebo to be able to work with SITL. This guide assumes
+you have the full desktop ROS melodic package with gazebo-9
+
+
+first we need freebuoyancy plugin, you can get and install it with these commands
+```
+git clone https://github.com/alexandrechamand/freebuoyancy_gazebo.git
+cd freebuoyancy_gazebo
+git checkout Update_gazebo9
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+```
