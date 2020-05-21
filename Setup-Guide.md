@@ -36,3 +36,13 @@ cmake ..
 make
 sudo make install
 ```
+THE NEXT TWO LINES NEED TO BE ADAPTED FOR YOUR PARTICULAR PATHS
+echo 'export GAZEBO_MODEL_PATH=~/ardupilot_gazebo/models' >> ~/.bashrc
+echo 'export GAZEBO_RESOURCE_PATH=~/ardupilot_gazebo/worlds:${GAZEBO_RESOURCE_PATH}' >> ~/.bashrc
+source ~/.bashrc
+```
+
+ok now we need a world to test the sub in, this can be acquired like this
+```
+git clone https://github.com/patrickelectric/bluerov_ros_playground
+```
