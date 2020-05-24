@@ -47,3 +47,20 @@ ok now we need a world to test the sub in, this can be acquired like this
 ```
 git clone https://github.com/patrickelectric/bluerov_ros_playground
 ```
+
+ok now everything is setup on your computer (assuming you have mavros and ROS installed). 
+Also running ROS and gazebo and SITL requires opening a lot of terminals at once, I recommend you learn how to use screen or tmux to manage this more easily.
+
+Here’s how you would start up the simulator
+
+Go to bluerov_ros_playground and start gazebo like this
+```
+cd bluerov_ros_playground
+source gazebo.sh
+gazebo worlds/underwater.world
+```
+
+now you can go to ardupilot/build/sitl/ArduSub/ in a new terminal and be able to start the SITL simulation with this command
+```    
+sim_vehicle.py -f gazebo-bluerov2 -L RATBeach --out=udp:0.0.0.0:14550 --console
+```
