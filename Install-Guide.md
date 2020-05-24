@@ -1,4 +1,10 @@
-# Seawolf 8 Software Setup Guide
+# Seawolf 8 Software Install Guide
+
+This setup guide assumes you are running on Ubuntu 18.04 (though 16.04 may still work) 
+
+First, install [ROS Melodic](http://wiki.ros.org/melodic/Installation). You will also need to install dependencies with apt (TODO - figure out rosdep and rosinstall). That can be done with the following command
+
+`poop`
 
 First thing to setup is a SITL build of ardupilot
 
