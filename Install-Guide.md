@@ -44,6 +44,22 @@ cmake ..
 make
 sudo make install
 ```
+
+now we need a link between SITL and gazebo which can be installed as a plugin
+with these commands
+```
+git clone https://github.com/alexandrechamand/ardupilot_gazebo.git
+cd ardupilot_gazebo
+git checkout ardupilot_gazebo9
+mkdir build
+cd build
+cmake ..
+make -j4
+sudo make install
+echo 'source /usr/share/gazebo/setup.sh' >> ~/.bashrc
+```
+
+
 THE NEXT TWO LINES NEED TO BE ADAPTED FOR YOUR PARTICULAR PATHS
 ```
 echo 'export GAZEBO_MODEL_PATH=~/ardupilot_gazebo/models' >> ~/.bashrc
