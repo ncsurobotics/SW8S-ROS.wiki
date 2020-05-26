@@ -1,4 +1,6 @@
-Here’s how you would start up the simulator
+The simulator can be most easily started using the parallel_start.sh script. This file requires that SW8_SOFTWARE_DIR points to your install directory. Running parallel_start.sh will start gazebo, SITL, as well as seawolf8.launch (which launches MAVROS and other required ROS components/commands)
+
+Here’s how you would start up the simulator manually
 
 Go to bluerov_ros_playground and start gazebo like this
 ```
