@@ -10,6 +10,8 @@ Now ROS and its package dependencies are installed
 
 Next we will set up a software-in-the-loop (SITL) simulation of ArduSub, which will emulate the same Pixhawk flight controller used on Seawolf 8
 
+It is important to note that most of the start up scripts assume that all of the following git clones will happen in the same directory. I recommend you have a directory set aside to hold all of the SW8/ROS related repositories, including the Seawolf-8-Software directory. Set the path SW8_SOFTWARE_DIR to point to this path in your bashrc.
+
 Start by cloning ArduPilot
 ```
 git clone https://github.com/ArduPilot/ardupilot
