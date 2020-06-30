@@ -24,3 +24,12 @@ to run these tests use the command `rostest <PACKAGE_NAME> <.TEST FILE>`
 ex:
 
 `rostest wolf_serial sanity_checks.test`
+
+# Writing Simulator Enabled (system level) tests
+Writing system tests is similar to unit tests, but there is a more strict guideline on how these tests should be written for Seawolf 8. The following elements should be considered when writing a system test
+* target: this is what the system test wants the robot to do, for example if it is a depth test, this would be the target depth. It is easiest for the target to be some sort of natural number, as those are the easiest to quantify and fit into the described system.
+* tolerance: how close to the target is considered "passing", this is a percentage number i.e 10% tolerance means you can be within 10% of the target and still be considered passing.
+* hold time: how long the test should hold stay in tolerance of the target in order for it to be passing.
+* time out: if the goal is not reached in this amount of time the test is considered to be a failure.
+
+these values should be easily tweakable at the top of the test file. To see a good example of this please see test_pose.py, which shows how to write simple versions of these system tests.
