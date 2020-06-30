@@ -33,3 +33,5 @@ Writing system tests is similar to unit tests, but there is a more strict guidel
 * time out: if the goal is not reached in this amount of time the test is considered to be a failure.
 
 these values should be easily tweakable at the top of the test file. To see a good example of this please see test_pose.py, which shows how to write simple versions of these system tests.
+
+writing a launch file for these tests is more complicated. For now the recommendation is to copy what is in test_seawolf8.launch and then add in a test tag at the end of the file that runs your system test (a good example of this is test_pose.test). This can be launched in a similar manner with `rostest <PACKAGE_NAME> <.TEST FILE>` however this will not work in isolation, since the simulation software needs to be running. It is recommended to use the test_start.sh file to start your tests, and just change the rostest line to change which tests are run (a more elegant and permanent solution for this will come soon)
