@@ -22,6 +22,8 @@ If you don't want to clone the repo and build it everytime you want to run some 
 
 s8t is just a name and you can choose whatever name you like. Something important to note is that the dockerfile uses the contents of your local Seawolf-8-Software directory in the container, not whats on github.
 
+Also important to note is that sometimes you cannot stop the container with Control+C, so instead you must open a second terminal, and run the command `sudo docker stop <SESSION_NAME>`
+
 # Some details about how test_start.sh works, and other docker quirks
 While trying to get github actions to behave properly, I learned there are a lot of quirks with docker, specifically when trying to run applications that generally except a live interactive user to be running them. There are two types of bash shells, login shells and non-login shells, which generally tell the terminal if .bashrc should be sourced, and other things of that nature. It is very important for .bashrc to be sourced for all of ROS to work, so you need to be sure that bash is started in login mode. In a docker file this can be achieved with this line
 
