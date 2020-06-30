@@ -13,6 +13,15 @@ you can now run commands in the container, and explore its contents. Something i
 * No graphical applications can be run while in docker (currently), it has no access to X server, and if you try to launch rqt_graph or other graphical tools, they will not run.
 * you can launch another terminal instance in the same docker instance with this command `docker exec -it <SESSION_NAME> bash` the session name can be found through `sudo docker ps`
 
+## Launching from a dockerfile
+If you don't want to clone the repo and build it everytime you want to run some tests, its much quicker to run the container via dockerfile. The dockerfile included in the repo is setup to execute system tests on run. If you're in the same dir as the dockerfile, you can use it with these two commands
+
+`sudo docker build -t s8t .`
+
+`sudo docker run s8t`
+
+s8t is just a name and you can choose whatever name you like. Something important to note is that the dockerfile uses the contents of your local Seawolf-8-Software directory in the container, not whats on github.
+
 # Some details about how test_start.sh works, and other docker quirks
 While trying to get github actions to behave properly, I learned there are a lot of quirks with docker, specifically when trying to run applications that generally except a live interactive user to be running them. There are two types of bash shells, login shells and non-login shells, which generally tell the terminal if .bashrc should be sourced, and other things of that nature. It is very important for .bashrc to be sourced for all of ROS to work, so you need to be sure that bash is started in login mode. In a docker file this can be achieved with this line
 
