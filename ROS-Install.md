@@ -16,7 +16,7 @@ Open up a terminal in Ubuntu and run the following commands.
 
 `sudo apt install ros-melodic-desktop-full`
 
-Ok now you need to open your .bashrc file. Load up your favorite text editor (if you don't have one yet, you should find one), and open the file ~/.bashrc This file has the commands that are run every time you start up your shell, and there's a few you need to get ROS working. Add the following line to your bashrc
+Now you need to open your .bashrc file. Load up your favorite text editor (if you don't have one yet, you should find one), and open the file ~/.bashrc This file has the commands that are run every time you start up your shell, and there's a few you need to get ROS working. Add the following line to your bashrc
 
 ```source /opt/ros/melodic/setup.bash```
 
