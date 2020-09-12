@@ -21,4 +21,4 @@ Ok now you need to open your .bashrc file. Load up your favorite text editor (if
 ```source /opt/ros/melodic/setup.bash```
 
 ## Turtlebot install
-** TODO AMR GO BACK TO YOUR UBUNTU INSTALL AND PASTE THE NOTES I HAD HERE** (not needed in any of the tutorials yet).
+**TODO AMR GO BACK TO YOUR UBUNTU INSTALL AND PASTE THE NOTES I HAD HERE** (not needed in any of the tutorials yet).
