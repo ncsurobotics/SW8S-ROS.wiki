@@ -33,6 +33,14 @@ Then it's time to actually build the ardupilot software as a SITL package
 ```
 you also need to add /ardupilot/Tools/autotest/ to your path, which can be done by adding this to your bash_rc `export PATH="~/ardupilot/Tools/autotest/:$PATH"` though that line will need to be changed if you stored the ardupilot folder elsewhere.
 
+if you are still having issues with getting SITL to run, you may have had an issue with your dependency install script, and the following commands may help:
+
+```
+pip3 install PyYAML mavproxy --user
+echo "export PATH=$PATH:$HOME/.local/bin" >> ~/.bashrc
+```
+
+
 Now we have to configure Gazebo (The ROS simulation environment) to be able to work with SITL. This guide assumes
 you have the full desktop ROS melodic package with gazebo-9
 
