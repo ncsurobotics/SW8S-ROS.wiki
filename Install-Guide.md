@@ -31,7 +31,7 @@ Then it's time to actually build the ardupilot software as a SITL package
 ./waf configure --board sitl
 ./waf sub
 ```
-you also need to add /ardupilot/Tools/autotest/ to your path, which can be done like this `export PATH="~/ardupilot/Tools/autotest/:$PATH"` though that will need to be changed if you stored the ardupilot folder elsewhere.
+you also need to add /ardupilot/Tools/autotest/ to your path, which can be done by adding this to your bash_rc `export PATH="~/ardupilot/Tools/autotest/:$PATH"` though that line will need to be changed if you stored the ardupilot folder elsewhere.
 
 Now we have to configure Gazebo (The ROS simulation environment) to be able to work with SITL. This guide assumes
 you have the full desktop ROS melodic package with gazebo-9
