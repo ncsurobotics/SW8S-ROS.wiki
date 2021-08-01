@@ -15,4 +15,4 @@ Now ROS and its package dependencies are installed.
 
 Create a catkin workspace as [detailed in this tutorial](http://wiki.ros.org/catkin/Tutorials/create_a_workspace). Navigate to the src directory and clone this project in as a package. Navigate into the seawolf8 directory run the command `git submodule update --init --recursive` to get some dependencies that are sub-modules in the repository.
 
-To complete the installation run `source devel/setup.bash` and then run `catkin_make` in the root directory of the workspace, there should be no errors.
+To complete the installation run `catkin_make` and then `source devel/setup.bash` in the root directory of the workspace, there should be no errors.
