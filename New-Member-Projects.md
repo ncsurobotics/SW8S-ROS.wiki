@@ -1,0 +1,1 @@
+This is the new member project which allows for new members to become familiar with Python, ROS, and GitHub.
