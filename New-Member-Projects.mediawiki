@@ -8,6 +8,7 @@ Welcome, this is the Python New Member Project! This will allow you to practice 
 Python is an object-orientated programming language or in other words a programming language that is heavily reliant on classes and objects. You will learn more about what classes and objects are at the end of this activity.
 
 == Strings, Data, and Boolean ==
+== Printing, Variables, and Inputs ==
 === Printing ===
 Printing is a function that allows us to display information communicated in the script to the terminal which enables us (the users) to view any desired information in a more user-friendly way.
 
@@ -43,9 +44,13 @@ First let’s consider the variable we will use, let’s use greeting.
 ::You would set the string equal to this variable using an equal sign (=). We will use the string “Hello, how are you?” What we want would look like ::this…
 ::<code>greeting = “Hello, how are you?”</code>
 ::<br />We have created the variable, but at this time the string we want to view will not print itself if the script we are using is ran. In order to ::ensure our string will be printed in the terminal we would have to print the variable. This is done like this…
+::<code>print(greeting)</code>
+You can also print whatever your variable is set to by calling the variable. You can call the variable by typing it into the terminal.
+
+Let's try another exercise. Say you want to print a string that says hello to someone but you want to be able to change the name of the person you are talking to without rewriting your entire greeting. How could you do this?
 
 === Inputs ===
-== Printing, Variables, and Inputs ==
+
 == if, elif, and else Statements ==
 == For and While Loops ==
 == Functions and Parameters ==
