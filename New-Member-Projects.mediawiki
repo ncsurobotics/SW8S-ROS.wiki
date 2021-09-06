@@ -58,4 +58,9 @@ Let's try another exercise. Say you want to print a string that says hello to so
 == Accessing Python from the Terminal ==
 
 = ROS =
+Here are some cool ROS videos Amr Moussa put together.
+{{#evu:https://www.youtube.com/watch?v=f_kWPmAiDRw&list=PLQBN-MiAx2-QketiBeiobpwrWVkX2DCxL
+|alignment=right
+}}
+
 = OpenCV =
