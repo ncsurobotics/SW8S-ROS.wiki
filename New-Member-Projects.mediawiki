@@ -1,0 +1,56 @@
+# Coming Soon...
+This is the new member project which allows for new members to become familiar with GitHub, Python, ROS, and OpenCV.
+= GitHub =
+= Python =
+Welcome, this is the Python New Member Project! This will allow you to practice very basic concepts in python.
+
+== What is Python? ==
+Python is an object-orientated programming language or in other words a programming language that is heavily reliant on classes and objects. You will learn more about what classes and objects are at the end of this activity.
+
+== Strings, Data, and Boolean ==
+=== Printing ===
+Printing is a function that allows us to display information communicated in the script to the terminal which enables us (the users) to view any desired information in a more user-friendly way.
+
+Let’s run through some easy exercises to show you how you can use the print function.
+::My name is Tajah Trapier, I want to make a script that prints a greeting with my name into the terminal, “Hello, my name is Tajah Trapier.”.
+	
+::We first start by writing the “Print” function. The print function consists of the statement “print” followed by a set of parenthesis (you do not have to include parenthesis in newer versions of Python). In other words, the print function looks like this, print() or print. 
+
+::Inside the parenthesis, will be the information you want to print. So if I were to print my greeting, I would do this…
+
+::<code>print(“Hello, my name is Tajah Trapier.”)</code>
+
+::As a result, I would see this in my python IDE terminal.
+
+::<code>Hello, my name is Tajah Trapier.</code>
+
+Checkpoint 1: Let’s say you want to print the sentence, “Why am I doing this?”. How would you do this?
+
+::Answer: You would place this string inside a print() function.
+
+::<code>print(“Why am I doing this?”)</code>
+
+You may have noticed that all of my strings have quotations(“”) around them. This is important if you want your script to know that it is printing a string, if you do not have quotations around the string you want to print, Python will not recognise what you are trying to print as a string. As a result, unless the information you are trying to print is a data type, there will be an error because words unless “True” (1) or “False” (0) do not correlate as numbers. It is important to note that if you want to print words or a string, then you should place the desired information between quotation marks.
+
+=== Variables ===
+
+In python, variables exist. Variables serve as a way for you to save information so that it may be easily recalled without having to rewrite that information. For example, you want to print a greeting whenever you want without having to write out the entire greeting. The variable can be any name but for future reference your variable should be specific to the task it does or data it takes and it is recommended that you use camelCase.
+
+camelCase is a formatting method for variables where the first word of your variable is lowercase and the words that follow are uppercase.
+::For example you want to make a variable called data collector, you would format it like this... dataCollector. If you wanted to make a variable called ::send integer data, you would format it like this… sendIntegerData.
+
+First let’s consider the variable we will use, let’s use greeting. 
+::You would set the string equal to this variable using an equal sign (=). We will use the string “Hello, how are you?” What we want would look like ::this…
+::<code>greeting = “Hello, how are you?”</code>
+::<br />We have created the variable, but at this time the string we want to view will not print itself if the script we are using is ran. In order to ::ensure our string will be printed in the terminal we would have to print the variable. This is done like this…
+
+=== Inputs ===
+== Printing, Variables, and Inputs ==
+== if, elif, and else Statements ==
+== For and While Loops ==
+== Functions and Parameters ==
+== Classes and Arguments ==
+== Accessing Python from the Terminal ==
+
+= ROS =
+= OpenCV =
