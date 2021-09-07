@@ -142,6 +142,17 @@ On the blank line, we will write our action in case the condition is found true.
 It seems like we're done but we're not, there is a scenario which we have not considered that could happen. What if the value our variable is set to isn't "green", "yellow", or "red"? Right now, our program would just tell the user to "Stop" but we only want the user told "Stop" if <code>trafficLight</code> is "red", how could we fix this?
 <br/>Another '''elif''' statement!
 <br/>We can place another '''elif''' statement after our first '''elif''' which functions to "Stop" the user when <code>trafficLight</code> is equal to "red".
+<br/><img src='https://www.linkpicture.com/q/hello20.png' type='image'>
+
+We still have to add our '''else''' statement. We can use the '''else''' statement to output an error anytime our variable is equal to anything other than "green", "yellow, or "red". We can do this by adding <code>else</code>: to the line below our last line of code. After the else statement, we can have our program print "Error: Value Unrecognized".
+<br/><img src='https://www.linkpicture.com/q/hello21.png' type='image'>
+
+Set your variable equal to "red" and run the program...
+<br/><img src='https://www.linkpicture.com/q/hello22.png' type='image'>
+<br/>Try setting your variable to a random value and run the program...
+<br/><img src='https://www.linkpicture.com/q/hello23.png' type='image'>
+
+Congratulations, you have written your first Python if/elif/else statement! :)
 
 == For and While Loops ==
 == Functions and Parameters ==
