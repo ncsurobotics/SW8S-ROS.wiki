@@ -8,3 +8,4 @@ Welcome to the Seawolf-8-Software wiki!
 # [Ubuntu Dual Boot Setup](https://github.com/ncsurobotics/seawolf8/wiki/Ubuntu-20.04-Dual-Boot-Setup)
 # [Using TF2, a Practical Guide](https://github.com/ncsurobotics/seawolf8/wiki/Using-TF2,-a-Practical-Guide)
 # [Writing Tests](https://github.com/ncsurobotics/seawolf8/wiki/Writing-Tests)
+#[Using the Seawolf 8 Docker Container for Testing](https://github.com/ncsurobotics/seawolf8/wiki/Using-the-Seawolf-8-Docker-Container-for-Testing)
