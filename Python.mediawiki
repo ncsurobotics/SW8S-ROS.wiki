@@ -97,4 +97,4 @@ What if you want to save the input and apply it elsewhere? Easy, set your input 
 == Accessing Python from the Terminal ==
 ==Sources==
 https://www.python.org/
-https://dataled.academy/guides/data-types/
+<br/>https://dataled.academy/guides/data-types/
