@@ -106,12 +106,22 @@ Let’s use the previous example regarding the traffic light. We want to make a 
 :We would first consider the conditional statements we want to use. We could create a variable that can be set to either "green" or "red" and if the that variable is "green" the condition holds true otherwise the condition holds false. Let's call our variable <code>trafficLight</code>.
 
 Before we begin, we should move from operating in the terminal or python shell and to a file. In your IDE create a new file and name it new_member_project.
-We start by writing our '''if''' statement, if else statements always begin with an '''if''' statement. Our condition with be if trafficLight equals "green".
-<code>if trafficLight</code> == <code>“green”</code>
+We start by setting our variable, for now we will set it equal to "green". <code>trafficLight</code>=<code>“green”</code>
+<br/><img src='https://www.linkpicture.com/q/hello10_1.png' type='image'>
+<br/>Afterwards we will write our '''if''' statement, if else statements always begin with an '''if''' statement. Our condition will be if trafficLight equals "green".
+<br/><code>if trafficLight</code> == <code>“green”</code>
 ::*Notice that instead of using "=" we used "==". This is because we use "=" when setting a variable equal to a value, using "==" for comparison creates less confusion for the computer.
 If we were to write this condition in our script file followed the enter key, we should see this.
-<br/><img src='https://www.linkpicture.com/q/hello10.png' type='image'>
+<br/><img src='https://www.linkpicture.com/q/hello11.png' type='image'>
 
+On the next line, we will enter the action we wish the computer to perform for the given condition. In our case, we want to tell the user to go which can be done using a print statement. <code>print(“Go”)</code>
+<br/><img src='https://www.linkpicture.com/q/hello12.png' type='image'>
+
+Now we want to implement our '''else''' statement. This is done by entering <code>else</code> on the next line.
+<br/><img src='https://www.linkpicture.com/q/hello13.png' type='image'>
+
+<br/> On the next line we will enter the action we want implemented given that the condition is proven false. We want our script to print "Stop". <code>print(“Stop”)</code>
+<br/><img src='https://www.linkpicture.com/q/hello14.png' type='image'>
 == For and While Loops ==
 == Functions and Parameters ==
 == Classes and Arguments ==
