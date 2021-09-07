@@ -95,6 +95,7 @@ What if you want to save the input and apply it elsewhere? Easy, set your input 
 == if, elif, and else Statements ==
 What are if, elif, and else statements? These are conditional statements, conditional statements are a method that allows for the computer to perform an action or make a decision based on whether a condition is met/holds True. For example, if the traffic light is green (True) then go if the traffic light is not green (False) stop. 
 
+=== if/else ===
 If, elif, and else statements are common conditional statements that use the logic that ‘’’if’’’ a condition is found to be true then it will perform the following action and ‘’’else’’ or if it is not to be true but false then it will perform a different action.
 The typical structure of a if else statement is like this is...
 <br/><code>if condition</code>: 
@@ -128,6 +129,7 @@ Try running the program, you should see this if trafficLight is equal to "green"
 <br/>and this if trafficLight is equal to "red".
 <br/><img src='https://www.linkpicture.com/q/hello16.png' type='image'>
 
+=== elif ===
 We have successfully made a program that tells the user to go when the traffic light is green and stop when the traffic light is red, but what about when the traffic light it yellow? Fear not, that is what '''elif''' is for.
 
 <br/>'''elif''' is short for else if. '''elif''' allows for the computer to check for multiple conditions where if the '''elif''' statement isn't met the program will continue to the next '''elif''' or '''else''' statement. In our case, we want to write an elif statement that checks if our variable <code>trafficLight</code> is equal to "yellow". If our variable does, we will print "slow down" to the user. Between our if and else statement we will type <code>elif trafficLight</code>:==<code>“yellow”</code>
@@ -155,6 +157,8 @@ Set your variable equal to "red" and run the program...
 Congratulations, you have written your first Python if/elif/else statement! :)
 
 == For and While Loops ==
+=== For ===
+=== While ===
 == Functions and Parameters ==
 == Classes and Arguments ==
 == Accessing Python from the Terminal ==
