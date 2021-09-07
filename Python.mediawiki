@@ -122,6 +122,27 @@ Now we want to implement our '''else''' statement. This is done by entering <cod
 
 <br/> On the next line we will enter the action we want implemented given that the condition is proven false. We want our script to print "Stop". <code>print(“Stop”)</code>
 <br/><img src='https://www.linkpicture.com/q/hello14.png' type='image'>
+
+Try running the program, you should see this if trafficLight is equal to "green"...
+<br/><img src='https://www.linkpicture.com/q/hello15.png' type='image'>
+<br/>and this if trafficLight is equal to "red".
+<br/><img src='https://www.linkpicture.com/q/hello16.png' type='image'>
+
+We have successfully made a program that tells the user to go when the traffic light is green and stop when the traffic light is red, but what about when the traffic light it yellow? Fear not, that is what '''elif''' is for.
+
+<br/>'''elif''' is short for else if. '''elif''' allows for the computer to check for multiple conditions where if the '''elif''' statement isn't met the program will continue to the next '''elif''' or '''else''' statement. In our case, we want to write an elif statement that checks if our variable <code>trafficLight</code> is equal to "yellow". If our variable does, we will print "slow down" to the user. Between our if and else statement we will type <code>elif trafficLight</code>:==<code>“yellow”</code>
+<br/><img src='https://www.linkpicture.com/q/hello17.png' type='image'>
+
+On the blank line, we will write our action in case the condition is found true. We want to print "Slow Down". <code>print(“Slow Down”)</code>
+<br/><img src='https://www.linkpicture.com/q/hello18.png' type='image'>
+
+<br/>Set your variable equal to "yellow" and try running the program now. Your program should output this...
+<br/><img src='https://www.linkpicture.com/q/hello19.png' type='image'>
+
+It seems like we're done but we're not, there is a scenario which we have not considered that could happen. What if the value our variable is set to isn't "green", "yellow", or "red"? Right now, our program would just tell the user to "Stop" but we only want the user told "Stop" if <code>trafficLight</code> is "red", how could we fix this?
+<br/>Another '''elif''' statement!
+<br/>We can place another '''elif''' statement after our first '''elif''' which functions to "Stop" the user when <code>trafficLight</code> is equal to "red".
+
 == For and While Loops ==
 == Functions and Parameters ==
 == Classes and Arguments ==
