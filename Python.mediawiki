@@ -157,7 +157,12 @@ Set your variable equal to "red" and run the program...
 Congratulations, you have written your first Python if/elif/else statement! :)
 
 == For and While Loops ==
+
+We have already covered if/elif/else conditional statement but there are two more common conditional statements called for and while loops.
 === For ===
+'''for''' loops are a type of conditional statement that performs the actions listed within in it for the amount of times specified by the user.
+It is structured like the following <code> for i in number </code>, where '''for''' is the calling of the conditional statement, '''i''' is the iteration or the current number of times you have ran your loop, and '''number''' is the number of times you want your loop ran.
+So in 
 === While ===
 == Functions and Parameters ==
 == Classes and Arguments ==
