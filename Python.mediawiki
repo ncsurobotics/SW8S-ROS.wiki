@@ -79,7 +79,7 @@ First let’s consider the variable we will use, let’s use greeting.
 
 === Inputs ===
 
-What is you want to ask a question and save the answer as a variable? You can use the "input" function for that. The input function <code>input()</code> is a function that allows you to save a string that will be prompted in the terminal to be answered to.
+What if you want to ask a question and save the answer as a variable? You can use the "input" function for that. The input function <code>input()</code> is a function that allows you to save a string that will be prompted in the terminal to be answered to.
 
 For example, you want to ask someone "How's the weather?" and what the user to respond.
 You would first start by writing out the input function <code>input(</code> followed by your question prompt and a closing parenthesis <code>input(“How’s the weather?”)</code> .
