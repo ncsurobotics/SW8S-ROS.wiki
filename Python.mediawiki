@@ -69,7 +69,7 @@ First let’s consider the variable we will use, let’s use greeting.
 ::Using comma(,) --> <code>print(“Hello”, name, “.”)</code>
 ::'''Output:''' <code>Hello Tajah .</code>
 ::Using plus sign(+) --> <code>print(“Hello ” + name +“.”)</code>
-::*Notice how a space was placed after "Hello" in the plus sign scenario and this is because without this space there would be no space between the name and "Hello".
+::*Notice how a space was placed after "Hello" in the plus sign scenario because without this space there would be no space between the name and "Hello".
 ::'''Output:''' <code>Hello Tajah.</code>
 ::Without the space after "Hello" your output would look like this...
 ::'''Output:''' <code>HelloTajah.</code>
