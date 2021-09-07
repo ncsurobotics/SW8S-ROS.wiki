@@ -90,7 +90,28 @@ You would first start by writing out the input function <code>input(</code> foll
 
 What if you want to save the input and apply it elsewhere? Easy, set your input function equal to a variable.
 <br/><img src='https://www.linkpicture.com/q/hello9.png' type='image'>
+
+
 == if, elif, and else Statements ==
+What are if, elif, and else statements? These are conditional statements, conditional statements are a method that allows for the computer to perform an action or make a decision based on whether a condition is met/holds True. For example, if the traffic light is green (True) then go if the traffic light is not green (False) stop. 
+
+If, elif, and else statements are common conditional statements that use the logic that ‘’’if’’’ a condition is found to be true then it will perform the following action and ‘’’else’’ or if it is not to be true but false then it will perform a different action.
+The typical structure of a if else statement is like this is...
+<br/><code>if condition</code>: 
+::<code>action</code> 
+<code>else</code>:
+::<code>action</code>
+
+Let’s use the previous example regarding the traffic light. We want to make a program that tells the user to go when the light is green but stop when the light is not green. How could we do this?
+:We would first consider the conditional statements we want to use. We could create a variable that can be set to either "green" or "red" and if the that variable is "green" the condition holds true otherwise the condition holds false. Let's call our variable <code>trafficLight</code>.
+
+Before we begin, we should move from operating in the terminal or python shell and to a file. In your IDE create a new file and name it new_member_project.
+We start by writing our '''if''' statement, if else statements always begin with an '''if''' statement. Our condition with be if trafficLight equals "green".
+<code>if trafficLight</code> == <code>“green”</code>
+::*Notice that instead of using "=" we used "==". This is because we use "=" when setting a variable equal to a value, using "==" for comparison creates less confusion for the computer.
+If we were to write this condition in our script file followed the enter key, we should see this.
+<br/><img src='https://www.linkpicture.com/q/hello10.png' type='image'>
+
 == For and While Loops ==
 == Functions and Parameters ==
 == Classes and Arguments ==
