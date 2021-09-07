@@ -10,9 +10,15 @@ Python is an object-orientated programming language or in other words a programm
 == Data, Strings, and Boolean ==
 
 A data type is an attribute of data that tells your computer or compiler how to interpret it. The five common data types are integers, strings, floating points, bools, characters.
-::*'''Integers:'''
-::*'''Floating Point:'''
-::*'''Strings:'''
+::*'''Integers:''' this data type represents negative and positive whole number and not fractional.
+::::<code>0,1,2,-3,</code>
+::*'''Floating Point:''' this data type represents decimal/fractional numbers.
+::::<code>1.25,0.4444,-0.25</code>
+::*'''Strings:''' this data types represents information that may take the form of text. Text includes both words/phrases and even numbers that you maye want too take string form.
+::::<code>Hello, (910)754-8673</code>
+::*'''Boolean:''' this data type represents values <code>true</code> or <code>false</code>, where ''true'' equals 1 and ''false'' equals 0.
+::::<code>True, False</code>
+::*'''Characters:''' this data type is used to store a single letter, digit, blank space, symbol, or punctuation mark.
 == Printing, Variables, and Inputs ==
 === Printing ===
 Printing is a function that allows us to display information communicated in the script to the terminal which enables us (the users) to view any desired information in a more user-friendly way.
@@ -35,7 +41,7 @@ Let’s run through some easy exercises to show you how you can use the print fu
 ::<br />'''Answer:''' You would place this string inside a print() function.
 ::<code>print(“Why am I doing this?”)</code>
 ::<img src='https://www.linkpicture.com/q/hello3_1.png' type='image'>
-You may have noticed that all of my strings have quotations(“”) around them. This is important if you want your script to know that it is printing a string, if you do not have quotations around the string you want to print, Python will not recognise what you are trying to print as a string. As a result, unless the information you are trying to print is a data type, there will be an error because words, unless “True” (1) or “False” (0), do not correlate as numbers. It is important to note that if you want to print words or a string, then you should place the desired information between quotation marks.
+You may have noticed that all of my strings have quotations(“”) around them. This is important if you want your script to know that it is printing a string, if you do not have quotations around the text you want to print, Python will not recognize what you are trying to print as a string. As a result, unless the information you are trying to print is a numerical data type, there will be an error because words, unless “True” (1) or “False” (0), do not correlate as numbers. It is important to note that if you want to print text or a string, then you should place the desired information between quotation marks.
 
 === Variables ===
 
