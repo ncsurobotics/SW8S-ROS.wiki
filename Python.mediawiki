@@ -166,7 +166,7 @@ So if we were to say '''number''' is equal to 10 and we were to run <code> for i
 
 Let's try an exercise, we want to make a script that takes a variable equal to 0 called digit and adds 1 to it each time for a total of 10 times. We could do this by writing out "digit = digit+1" ten times or by using a for loop.
 We should first determine how to structure our for loop. Our for loop would begin with <code>for i in</code> and we would want to set number so that it is iterable 10 times. In order to do this we can set '''number''' equal to range(1,10). We use range because it will create a list of numbers from 1 to 10 and since lists are iterable this works! Note that you cannot set your number variable equal to an integer because integers are not iterable.
-
+Inside the for loop is what we want performed 10 times, in our case it is "digit = digit+1"
 === While ===
 == Functions and Parameters ==
 == Classes and Arguments ==
