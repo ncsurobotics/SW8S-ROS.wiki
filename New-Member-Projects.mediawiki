@@ -7,7 +7,12 @@ Welcome, this is the Python New Member Project! This will allow you to practice 
 == What is Python? ==
 Python is an object-orientated programming language or in other words a programming language that is heavily reliant on classes and objects. You will learn more about what classes and objects are at the end of this activity.
 
-== Strings, Data, and Boolean ==
+== Data, Strings, and Boolean ==
+
+A data type is an attribute of data that tells your computer or compiler how to interpret it. The five common data types are integers, strings, floating points, bools, characters.
+::*'''Integers:'''
+::*'''Floating Point:'''
+::*'''Strings:'''
 == Printing, Variables, and Inputs ==
 === Printing ===
 Printing is a function that allows us to display information communicated in the script to the terminal which enables us (the users) to view any desired information in a more user-friendly way.
@@ -37,7 +42,7 @@ You may have noticed that all of my strings have quotations(“”) around them.
 In python, variables exist. Variables serve as a way for you to save information so that it may be easily recalled without having to rewrite that information. For example, you want to print a greeting whenever you want without having to write out the entire greeting. The variable can be any name but for future reference your variable should be specific to the task it does or data it takes and it is recommended that you use camelCase.
 
 camelCase is a formatting method for variables where the first word of your variable is lowercase and the words that follow are uppercase.
-::For example you want to make a variable called data collector, you would format it like this... dataCollector. If you wanted to make a variable called ::send integer data, you would format it like this… sendIntegerData.
+::For example you want to make a variable called data collector, you would format it like this... <code>dataCollector</code>. If you wanted to make a variable called ::send integer data, you would format it like this... <code>sendIntegerData</code>.
 
 First let’s consider the variable we will use, let’s use greeting. 
 ::You would set the string equal to this variable using an equal sign (=). We will use the string “Hello, how are you?”. What we want would look like this…
