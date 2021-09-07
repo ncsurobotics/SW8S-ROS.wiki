@@ -74,8 +74,14 @@ First let’s consider the variable we will use, let’s use greeting.
 What is you want to ask a question and save the answer as a variable? You can use the "input" function for that. The input function <code>input()</code> is a function that allows you to save a string that will be prompted in the terminal to be answered to.
 
 For example, you want to ask someone "How's the weather?" and what the user to respond.
-You would first start by writing out the input function <code>input(</code> followed by your question prompt <code
+You would first start by writing out the input function <code>input(</code> followed by your question prompt and a closing parenthesis <code>input(“How’s the weather?”)</code> .
+<br/><img src='https://www.linkpicture.com/q/hello6.png' type='image'>
+<br/>As a result you will see your terminal prompt you for a response to which you can type any input to.
+<br/><img src='https://www.linkpicture.com/q/hello7.png' type='image'>
+<br/><img src='https://www.linkpicture.com/q/hello8.png' type='image'>
 
+What if you want to save the input and apply it elsewhere? Easy, set your input function equal to a variable.
+<br/><img src='https://www.linkpicture.com/q/hello9.png' type='image'>
 == if, elif, and else Statements ==
 == For and While Loops ==
 == Functions and Parameters ==
