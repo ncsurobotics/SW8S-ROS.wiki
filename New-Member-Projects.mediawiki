@@ -1,4 +1,5 @@
 # Coming Soon...
+<img src="/Users/tajah/Desktop/URC/python_member_project/hello1.png" >
 This is the new member project which allows for new members to become familiar with GitHub, Python, ROS, and OpenCV.
 = GitHub =
 = Python =
