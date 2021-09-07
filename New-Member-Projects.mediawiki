@@ -59,6 +59,5 @@ Let's try another exercise. Say you want to print a string that says hello to so
 
 = ROS =
 Here are some cool ROS videos Amr Moussa put together.
-<embedvideo service="youtube">https://www.youtube.com/watch?v=pSsYTj9kCHE</embedvideo>
 
 = OpenCV =
